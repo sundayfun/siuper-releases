@@ -2,14 +2,14 @@
   "platform": "macos",
   "app": "Sunny",
   "version": "1.0.13",
-  "build": 12995,
+  "build": 12998,
   "channel": "stable",
   "url": "https://github.com/sundayfun/siuper-releases/releases/download/latest/Sunny.dmg",
-  "archive_url": "https://github.com/sundayfun/siuper-releases/releases/download/mac-1.0.13+12995/SunnyMac-1.0.13-12995.dmg",
-  "tag": "mac-1.0.13+12995",
-  "sha256": "d64df94452be85ab7039519a1e128a7f805efed240a931fe42b10554559b3e05",
-  "size": 145576660,
+  "archive_url": "https://github.com/sundayfun/siuper-releases/releases/download/mac-1.0.13+12998/SunnyMac-1.0.13-12998.dmg",
+  "tag": "mac-1.0.13+12998",
+  "sha256": "b6f080b6ec39b6163a88ba97dcc0597be20e50c76c189ff64525e56c81688582",
+  "size": 145595559,
   "min_system_version": "12.0",
-  "notes": "Sunny for Mac 1.0.13 (12995)",
-  "published_at": "2026-12-10T15:38:40Z"
+  "notes": "Sunny for Mac 1.0.13 (12998)",
+  "published_at": "2026-12-10T16:32:07Z"
 }
